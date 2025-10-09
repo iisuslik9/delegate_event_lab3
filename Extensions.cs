@@ -1,0 +1,32 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Delegate_and_Events
+{
+    public static class Extensions
+    {
+        public static T GetMax<T>(this IEnumerable<T> collection, Func<T, float> convertToNumber) where T : class
+        {
+            if (collection == null)
+                throw new ArgumentNullException(nameof(collection));
+            if (convertToNumber == null)
+                throw new ArgumentNullException(nameof(convertToNumber));
+
+            T maxElement = null;
+            float maxValue = float.MinValue;
+            foreach (var item in collection)
+            {
+                float value = convertToNumber(item);
+                if (maxElement == null || value > maxValue)
+                {
+                    maxValue = value;
+                    maxElement = item;
+                }
+            }
+            return maxElement;
+        }
+    }
+}

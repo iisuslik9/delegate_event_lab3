@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Delegate_and_Events")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d28310fcedeb61c1f35d31405b1eb5524382d9f6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1126df49bf20d9db98e73b3ec44087f41097c9e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Delegate_and_Events")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Delegate_and_Events")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
